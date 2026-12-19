@@ -1,5 +1,4 @@
     # Deadline Urgency Ranker
-    #### Video Demo:  https://youtu.be/VFkt6Dtv-Kw?si=m9mwNOv4wAetT1JQ
     #### Description: Deadline Urgency Ranker is a command-line Python tool designed to help students decide which subject or task they should study first. When multiple exams, assignments, or projects pile up at the same time, it can be hard to choose which task should be done first. This program ranks each subject by an urgency score so you can focus on the highest-priority one first. When run, the program asks you to enter at least 2 subjects. For each subject you have to enter its difficulty level from 1-10, how many hours you have to study for it, and the amount of material as pages. After entering these, the program calculates an urgency score for each subject based on these values and ranks them from the most important to the least.
 
 project.py: It is the main Python file containing input validation, urgency calculation logic, and the main() function that ties everything together and prints the final results.
